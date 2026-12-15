@@ -14,9 +14,9 @@ export default function App() {
     <ThemeProvider>
       <AuthProvider>
         <StoreProvider>
-          <BrowserRouter>
+          <HashRouter>
             <AppRoutes />
-          </BrowserRouter>
+          </HashRouter>
           <ToastContainer
             position={rtl ? "top-left" : "top-right"}
             rtl={rtl}
