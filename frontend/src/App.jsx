@@ -1,4 +1,4 @@
-import { BrowserRouter } from "react-router-dom";
+import { HashRouter } from "react-router-dom";
 import { ToastContainer } from "react-toastify";
 import { useTranslation } from "react-i18next";
 import "react-toastify/dist/ReactToastify.css";
@@ -14,9 +14,9 @@ export default function App() {
     <ThemeProvider>
       <AuthProvider>
         <StoreProvider>
-          <BrowserRouter>
+          <HashRouter>
             <AppRoutes />
-          </BrowserRouter>
+          </HashRouter>
           <ToastContainer
             position={rtl ? "top-left" : "top-right"}
             rtl={rtl}
