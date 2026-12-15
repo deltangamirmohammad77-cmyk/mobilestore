@@ -1,0 +1,60 @@
+:root {
+  --navy: #0b1930;
+  --navy-2: #142c4d;
+  --blue: #2864b8;
+  --blue-hover: #1f5199;
+  --white: #ffffff;
+  --bg-soft: #f4f7fb;
+  --gray: #e8eef5;
+
+  --bg: var(--white);
+  --bg-alt: var(--bg-soft);
+  --card: var(--white);
+  --text: #0b1930;
+  --text-muted: #5a6b82;
+  --border: var(--gray);
+  --accent: var(--blue);
+  --accent-hover: var(--blue-hover);
+  --accent-text: #ffffff;
+  --section-dark: var(--navy);
+  --success: #1e9e6a;
+  --danger: #d64545;
+  --warning: #d98a1c;
+  --shadow: 0 2px 12px rgba(11, 25, 48, 0.08);
+  --shadow-lg: 0 12px 32px rgba(11, 25, 48, 0.14);
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 72px;
+
+  --radius-sm: 8px;
+  --radius: 12px;
+  --radius-lg: 20px;
+  --container: 1240px;
+  --nav-height: 72px;
+  --transition: 0.2s ease;
+
+  --font-fa: "Vazirmatn Variable", "Tahoma", sans-serif;
+  --font-en: "Manrope Variable", "Segoe UI", sans-serif;
+}
+
+[data-theme="dark"] {
+  --bg: #07111f;
+  --bg-alt: #0b1930;
+  --card: #10223d;
+  --text: #eef3fa;
+  --text-muted: #9fb0c8;
+  --border: #1d3558;
+  --accent: #4b8be0;
+  --accent-hover: #6aa0ea;
+  --accent-text: #07111f;
+  --section-dark: #0b1930;
+  --shadow: 0 2px 12px rgba(0, 0, 0, 0.35);
+  --shadow-lg: 0 12px 32px rgba(0, 0, 0, 0.5);
+  color-scheme: dark;
+}

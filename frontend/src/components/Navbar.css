@@ -1,0 +1,105 @@
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: var(--bg);
+  border-bottom: 1px solid var(--border);
+}
+.navbar-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: var(--nav-height);
+  gap: var(--space-5);
+}
+.logo {
+  font-family: var(--font-en);
+  font-weight: 800;
+  font-size: 1.5rem;
+  letter-spacing: 0.08em;
+  color: var(--accent);
+}
+.nav-links {
+  display: flex;
+  gap: var(--space-5);
+}
+.nav-links a {
+  font-weight: 500;
+  color: var(--text-muted);
+  padding-block: 4px;
+  border-bottom: 2px solid transparent;
+  transition: color var(--transition);
+}
+.nav-links a:hover,
+.nav-links a.active {
+  color: var(--text);
+  border-bottom-color: var(--accent);
+}
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+.nav-actions button,
+.nav-actions a {
+  display: flex;
+  background: none;
+  border: 0;
+  color: var(--text);
+  cursor: pointer;
+  padding: 6px;
+  border-radius: var(--radius-sm);
+  font: inherit;
+}
+.nav-actions button:hover,
+.nav-actions a:hover {
+  background: var(--bg-alt);
+}
+.lang-btn {
+  font-weight: 700;
+  font-size: 0.85rem;
+}
+.menu-btn {
+  display: none !important;
+}
+
+@media (max-width: 900px) {
+  .menu-btn {
+    display: flex !important;
+  }
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: var(--nav-height);
+    inset-inline: 0;
+    flex-direction: column;
+    gap: 0;
+    background: var(--bg);
+    border-bottom: 1px solid var(--border);
+    padding: var(--space-3) var(--space-5);
+  }
+  .nav-links.open {
+    display: flex;
+  }
+  .nav-links a {
+    padding-block: var(--space-3);
+  }
+}
+.icon-badge {
+  position: relative;
+}
+.icon-badge span {
+  position: absolute;
+  top: -2px;
+  inset-inline-end: -2px;
+  min-width: 18px;
+  height: 18px;
+  padding: 0 4px;
+  display: grid;
+  place-items: center;
+  background: var(--accent);
+  color: var(--accent-text);
+  border-radius: 999px;
+  font-size: 0.7rem;
+  font-weight: 700;
+}

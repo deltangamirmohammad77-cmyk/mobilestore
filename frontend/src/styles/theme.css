@@ -1,0 +1,119 @@
+:root {
+  --bg: #ffffff;
+  --bg-alt: #f5f5f7;
+  --card: #f5f5f7;
+  --text: #0d0d0f;
+  --text-muted: #62626c;
+  --border: #e6e6ea;
+  --accent: #4f3ff0;
+  --accent-hover: #3d2ed0;
+  --accent-text: #ffffff;
+  --radius-sm: 12px;
+  --radius: 22px;
+}
+[data-theme="dark"] {
+  --bg: #000000;
+  --bg-alt: #0c0c0f;
+  --card: #131317;
+  --text: #f5f5f7;
+  --text-muted: #9b9ba6;
+  --border: #25252c;
+  --accent: #8577ff;
+  --accent-hover: #9e93ff;
+  --accent-text: #0a0a0f;
+}
+.btn {
+  border-radius: 999px;
+}
+.btn-primary {
+  background: var(--text);
+  color: var(--bg);
+}
+.btn-primary:hover:not(:disabled) {
+  background: var(--accent);
+  color: var(--accent-text);
+}
+.btn-light {
+  background: #fff;
+  color: #000;
+}
+.btn-light:hover {
+  transform: translateY(-2px);
+}
+.btn-ghost {
+  color: #fff;
+  border-color: rgba(255, 255, 255, 0.3);
+}
+
+.navbar {
+  background: rgba(0, 0, 0, 0.78);
+  backdrop-filter: blur(16px);
+  border-bottom-color: #1c1c22;
+  color: #f5f5f7;
+}
+.navbar .logo {
+  color: #fff;
+}
+.navbar .nav-actions > button,
+.navbar .nav-actions > a {
+  color: #f5f5f7;
+}
+.navbar .nav-actions > button:hover,
+.navbar .nav-actions > a:hover {
+  background: #1f1f26;
+}
+.navbar .nav-links a {
+  color: #a5a5b0;
+}
+.navbar .nav-links a:hover,
+.navbar .nav-links a.active {
+  color: #fff;
+}
+.navbar .search-box {
+  background: #000;
+}
+.navbar .search-form input {
+  color: #fff;
+}
+@media (max-width: 900px) {
+  .navbar .nav-links {
+    background: #000;
+  }
+}
+@media (max-width: 420px) {
+  .navbar .nav-actions {
+    gap: 0;
+  }
+  .navbar .logo {
+    font-size: 1.15rem;
+  }
+}
+
+.footer {
+  background: #000;
+  border-top: 1px solid #1c1c22;
+}
+.product-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 50px rgba(109, 91, 255, 0.25);
+}
+.product-image {
+  height: 270px;
+  background: #f5f5f7;
+}
+.heart {
+  background: #fff;
+  color: #555;
+}
+
+.product-img {
+  background: #f5f5f7;
+  border-radius: 16px;
+  overflow: hidden;
+}
+.product-img img {
+  mix-blend-mode: multiply;
+}
+.gallery-main {
+  background: #f5f5f7;
+}

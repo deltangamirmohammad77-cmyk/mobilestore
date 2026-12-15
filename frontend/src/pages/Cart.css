@@ -1,0 +1,122 @@
+.cart-page {
+  padding-block: var(--space-6) var(--space-8);
+}
+.cart-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.cart-layout {
+  display: grid;
+  grid-template-columns: 1fr 340px;
+  gap: var(--space-5);
+  align-items: start;
+  margin-top: var(--space-4);
+}
+.cart-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+.cart-item {
+  display: grid;
+  grid-template-columns: 96px 1fr auto;
+  gap: var(--space-4);
+  align-items: center;
+  padding: var(--space-4);
+}
+.cart-img {
+  height: 96px;
+  background: var(--bg-alt);
+  border-radius: var(--radius-sm);
+  padding: 6px;
+}
+.cart-info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.cart-info h3 {
+  margin: 0;
+  font-size: 1.05rem;
+}
+.cart-info small {
+  color: var(--text-muted);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.dot {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  border: 1px solid var(--border);
+  display: inline-block;
+}
+.cart-controls {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: var(--space-2);
+}
+.remove {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  background: none;
+  border: 0;
+  color: var(--danger);
+  cursor: pointer;
+  font: inherit;
+  font-size: 0.9rem;
+}
+.summary {
+  padding: var(--space-5);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  position: sticky;
+  top: calc(var(--nav-height) + 16px);
+}
+.summary h3 {
+  margin: 0;
+}
+.row {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--space-3);
+}
+.row.discount {
+  color: var(--success);
+}
+.row.total {
+  border-top: 1px solid var(--border);
+  padding-top: var(--space-3);
+  font-size: 1.15rem;
+}
+.empty-state svg {
+  color: var(--accent);
+  margin-bottom: var(--space-3);
+}
+@media (max-width: 900px) {
+  .cart-layout {
+    grid-template-columns: 1fr;
+  }
+  .summary {
+    position: static;
+  }
+}
+@media (max-width: 560px) {
+  .cart-item {
+    grid-template-columns: 72px 1fr;
+  }
+  .cart-img {
+    height: 72px;
+  }
+  .cart-controls {
+    grid-column: 1 / -1;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+}

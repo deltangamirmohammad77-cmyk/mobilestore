@@ -1,0 +1,55 @@
+.auth-page {
+  display: grid;
+  place-items: center;
+  padding: var(--space-7) var(--space-4);
+  min-height: 70vh;
+  background: var(--bg-alt);
+}
+.auth-form {
+  width: 100%;
+  max-width: 440px;
+  padding: var(--space-6);
+  display: flex;
+  flex-direction: column;
+}
+.auth-form h1 {
+  font-size: 1.6rem;
+}
+.auth-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--space-4);
+  gap: var(--space-3);
+  flex-wrap: wrap;
+}
+.auth-switch {
+  text-align: center;
+  margin: var(--space-4) 0 var(--space-2);
+}
+.auth-switch a {
+  color: var(--accent);
+  font-weight: 600;
+}
+.password-wrap {
+  position: relative;
+}
+.password-wrap .input {
+  padding-inline-end: 44px;
+}
+.password-wrap button {
+  position: absolute;
+  inset-block: 0;
+  inset-inline-end: 8px;
+  background: none;
+  border: 0;
+  color: var(--text-muted);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+}
+.note {
+  color: var(--text-muted);
+  text-align: center;
+  display: block;
+}
