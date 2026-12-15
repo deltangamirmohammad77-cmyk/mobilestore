@@ -4,8 +4,13 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
+<<<<<<< HEAD
     "predeploy":"npm run build",
     "deploy":"gh-pages -d dist",
+=======
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist",
+>>>>>>> e922e5e516f91219e9a072a9289a51a9d6698452
     "images": "node scripts/download-images.mjs",
     "predev": "node scripts/download-images.mjs",
     "dev": "vite",
