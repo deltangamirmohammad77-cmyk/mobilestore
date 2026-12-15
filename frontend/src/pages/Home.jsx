@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import { toast } from "react-toastify";
+import {imgUrl} from "../utils/format";
 import {
   ShieldCheck,
   Truck,
@@ -183,7 +184,7 @@ function HeroPhone({ product }) {
   return (
     <img
       className="hero-cutout"
-      src={`/images/hero/${product.id}.png`}
+      src={imgUrl(`/images/hero/${product.id}.png`)}
       alt={product.name}
       onError={() => setNoCutout(true)}
     />
