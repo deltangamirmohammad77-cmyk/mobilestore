@@ -16,3 +16,5 @@ export function discountPercent(price, oldPrice) {
 export function storageLabel(gb) {
   return gb >= 1024 ? `${gb / 1024}TB` : `${gb}GB`;
 }
+export const imgUrl = (path) =>
+  import.meta.env.BASE_URL + path.replace(/^\//, “”);
